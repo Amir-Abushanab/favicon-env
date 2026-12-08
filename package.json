@@ -87,14 +87,14 @@
     "prepare": "simple-git-hooks"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@playwright/test": "^1.64.1",
-    "@swc/core": "^1.16.18",
+    "@changesets/cli": "^3.1.0",
+    "@playwright/test": "^1.65.1",
+    "@swc/core": "^1.16.22",
     "@tanstack/intent": "^0.5.6",
-    "dependency-cruiser": "^18.7.0",
-    "knip": "^6.42.1",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
+    "dependency-cruiser": "^18.9.0",
+    "knip": "^6.49.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "publint": "^0.3.25",
     "simple-git-hooks": "^2.14.0",
     "tsup": "^9.0.0",
@@ -103,5 +103,5 @@
   "simple-git-hooks": {
     "pre-commit": "pnpm check"
   },
-  "packageManager": "pnpm@12.15.0"
+  "packageManager": "pnpm@12.25.1"
 }
