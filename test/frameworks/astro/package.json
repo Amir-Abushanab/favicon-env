@@ -7,7 +7,7 @@
     "start": "astro preview"
   },
   "dependencies": {
-    "astro": "^7.4.1",
+    "astro": "^7.4.13",
     "favicon-env": "workspace:*"
   }
 }
